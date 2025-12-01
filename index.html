@@ -1,0 +1,191 @@
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLIF.MULTI-SERVICES - Solutions Multiples</title>
+    <style>
+        /* Styles de base et Réinitialisation */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f5; /* Fond léger */
+            color: #2c3e50; /* Texte bleu-gris foncé */
+            line-height: 1.6;
+        }
+
+        /* En-tête Dynamique */
+        header {
+            background-color: #e74c3c; /* Rouge vif pour l'énergie */
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin-top: 5px;
+            font-style: italic;
+            font-size: 1.1em;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #34495e; /* Bleu foncé/gris pour la fiabilité */
+            color: white;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        nav a {
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #2ecc71; /* Vert au survol pour l'action */
+            color: #fff;
+        }
+
+        /* Contenu principal */
+        .container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-bottom: 70px;
+        }
+
+        /* Styles des sections */
+        section {
+            padding: 30px;
+            margin-bottom: 25px;
+            background-color: white;
+            border-radius: 10px; /* Coins plus arrondis */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        section h2 {
+            color: #e74c3c; /* Titres en rouge vif */
+            border-bottom: 3px solid #2ecc71; /* Soulignement vert */
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* Style spécifique pour les listes de services */
+        .service-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .service-list li {
+            background-color: #f8f9fa;
+            border-left: 5px solid #3498db; /* Bordure bleue pour l'impact */
+            padding: 10px 15px;
+            border-radius: 4px;
+            flex: 1 1 45%; /* Permet deux colonnes sur desktop, une sur mobile */
+        }
+        .service-list li strong {
+            color: #3498db;
+        }
+
+        /* Pied de page */
+        footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+            z-index: 100;
+        }
+
+        /* Media Queries pour la Responsivité */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+            nav a {
+                text-align: center;
+            }
+            .service-list li {
+                flex: 1 1 100%; /* Une seule colonne sur mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CLIF.MULTI-SERVICES</h1>
+    <p>Votre partenaire unique pour la Technologie, le Service et la Créativité</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#tech">Technologie</a>
+    <a href="#services">Services à la Personne</a>
+    <a href="#produits">Produits</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+    <section id="accueil">
+        <h2>Une solution, une équipe, de multiples compétences</h2>
+        <p>Chez CLIF.MULTI-SERVICES, nous réunissons une expertise technique pointue (Réseaux, Cybersécurité, Développement Web) et une gamme de services du quotidien (Surprises,Plomberie,Électricité,Art,Produits Utilitaires,Cuisine) pour répondre à tous vos besoins. Simplicité et qualité garanties.</p>
+    </section>
+
+    <section id="tech">
+        <h2>Expertise Informatique & Ingénierie 🖥️</h2>
+        <ul class="service-list">
+            <li><strong>Réseau et Systèmes :</strong> Installation, maintenance et optimisation de votre infrastructure informatique.</li>
+            <li><strong>Cybersécurité :</strong> Protection de vos données et de vos systèmes contre les menaces numériques.</li>
+            <li><strong>Développement Web :</strong> Création de sites web professionnels, responsives et sécurisés.</li>
+        </ul>
+    </section>
+
+    <section id="services">
+        <h2>Services à Domicile & Créativité ✨</h2>
+        <ul class="service-list">
+            <li><strong>Service Surprise :</strong> Création de moments inoubliables (Fleur éternelle, Fleur avec argent, Cartes personnalisées, Panier surprise, etc.).</li>
+            <li><strong>Électricité :</strong> Installation, réparation et maintenance électrique.</li>
+            <li><strong>Plomberie et Carrelage :</strong> Travaux de plomberie et pose de carrelage professionnels.</li>
+            <li><strong>Coupe de Cheveux à Domicile :</strong> Service de coiffure dans le confort de votre maison.</li>
+            <li><strong>Cuisine :</strong> Services de cuisine personnalisés ou pour événements.</li>
+            <li><strong>Art :</strong> Réalisation de Tableaux personnalisés et dessins sur demande.</li>
+        </ul>
+    </section>
+
+    <section id="produits">
+        <h2>Produits Ménagers & Hygiène 🧼</h2>
+        <p>Nous fournissons des produits de qualité pour l'entretien et l'hygiène :</p>
+        <ul class="service-list">
+            <li>Savon liquide</li>
+            <li>Désinfectant</li>
+            <li>Parfum et Suavitel</li>
+            <li>Vinaigre</li>
+            <li>**Autres compétences :** Contactez-nous pour d'autres services spécifiques.</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contactez-nous 📞</h2>
+        <p>Pour toute demande de service ou d'information :</p>
+        <p>Téléphone : **+(509) 4470-7471**</p>
+        <p>Email : **contact@clifmultiservices.com** (Adresse fictive, à remplacer)</p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2024 CLIF.MULTI-SERVICES - Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
